@@ -6,7 +6,7 @@ Proyek Mata Kuliah **Visualisasi Data dan Informasi**
 Program Studi Statistika, Fakultas Matematika dan Ilmu Pengetahuan Alam
 Universitas Jenderal Soedirman, Purwokerto, 2026
 
-**Kelompok 3**
+**Kelompok 3 Statistika A**
 
 ---
 
